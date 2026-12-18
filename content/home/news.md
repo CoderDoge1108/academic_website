@@ -103,7 +103,7 @@ design:
 
 * [12/16/2026] One paper got accepted to [ICLR'27](https://iclr.cc/Conferences/2027).
 
-* [12/06/2026] Attended [NeurIPS'26](https://neurips.cc/Conferences/2026).
+* [12/06/2026] Attended [NeurIPS'26](https://neurips.cc/Conferences/2026) in Sydney, NSW, Australia.
 
 * [11/12/2026] One paper got accepted to [EACL'27 Findings](https://2027.eacl.org/).
 
