@@ -97,11 +97,15 @@ design:
 
 # * [09/07/2026] Invited as a reviewer for [LLM4Code@ICSE'27](https://llm4code.github.io/).
 
-# * [11/12/2026] One paper got accepted to [EACL'27 Findings](https://2027.eacl.org/).
-
 ---
 
 ## 2026
+
+* [12/16/2026] One paper got accepted to [ICLR'27](https://iclr.cc/Conferences/2027).
+
+* [12/06/2026] Attended [NeurIPS'26](https://neurips.cc/Conferences/2026).
+
+* [11/12/2026] One paper got accepted to [EACL'27 Findings](https://2027.eacl.org/).
 
 * [10/25/2026] Invited as an Area Chair for [WWW'27](https://www2027.thewebconf.org/).
 
