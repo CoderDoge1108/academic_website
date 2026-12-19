@@ -101,6 +101,8 @@ design:
 
 ## 2026
 
+* [12/18/2026] One paper got accepted to [EACL'27 Industry](https://2027.eacl.org/calls/industry/) with apx. AR of 13.5%.
+
 * [12/16/2026] One paper got accepted to [ICLR'27](https://iclr.cc/Conferences/2027) with AR of 25.4%.
 
 * [12/06/2026] Attended [NeurIPS'26](https://neurips.cc/Conferences/2026) in Sydney, NSW, Australia.
